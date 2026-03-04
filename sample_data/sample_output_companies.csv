@@ -1,0 +1,6 @@
+company_normalized,speaker_count,speakers,titles,sessions
+Google,2,Emily Watson; James Rodriguez,Research Scientist; Senior Staff Engineer,Building Large Language Models at Scale
+Mayo Clinic,1,Dr. Aisha Patel,Chief Data Officer,Generative AI in Healthcare
+Meta Platforms,1,Lisa Park,Edge Computing Architect,Edge AI Deployment Strategies
+NVIDIA,2,Michael Torres; Sarah Chen,Director of AI Research; Healthcare AI Lead,"Accelerating AI Workloads with NVIDIA GPUs; Autonomous Vehicles: From Research to Production; Generative AI in Healthcare"
+Tesla,1,David Kim,VP of Autonomous Driving,"Autonomous Vehicles: From Research to Production"
