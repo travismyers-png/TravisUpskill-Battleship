@@ -1,0 +1,8 @@
+company_normalized,speaker_name,company_raw,speaker_title,conference_name,conference_year,session_title,session_id,session_type,session_date,source_url,confidence_score
+Google,Emily Watson,Google LLC,Research Scientist,NVIDIA GTC,2025,Building Large Language Models at Scale,S62420,Workshop,2025-03-18,https://www.nvidia.com/gtc/session-catalog/,1.0
+Google,James Rodriguez,Google LLC,Senior Staff Engineer,NVIDIA GTC,2025,Building Large Language Models at Scale,S62420,Workshop,2025-03-18,https://www.nvidia.com/gtc/session-catalog/,1.0
+Mayo Clinic,Dr. Aisha Patel,Mayo Clinic,Chief Data Officer,NVIDIA GTC,2025,Generative AI in Healthcare,S62533,Panel,2025-03-19,https://www.nvidia.com/gtc/session-catalog/,1.0
+Meta Platforms,Lisa Park,Meta Platforms Inc,Edge Computing Architect,NVIDIA GTC,2025,Edge AI Deployment Strategies,S62641,Talk,2025-03-19,https://www.nvidia.com/gtc/session-catalog/,1.0
+NVIDIA,Sarah Chen,NVIDIA Corporation,Director of AI Research,NVIDIA GTC,2025,"Accelerating AI Workloads with NVIDIA GPUs; Autonomous Vehicles: From Research to Production","S62315; S62755",Session,2025-03-18,https://www.nvidia.com/gtc/session-catalog/,1.0
+NVIDIA,Michael Torres,NVIDIA Corp.,Healthcare AI Lead,NVIDIA GTC,2025,Generative AI in Healthcare,S62533,Panel,2025-03-19,https://www.nvidia.com/gtc/session-catalog/,1.0
+Tesla,David Kim,Tesla Inc.,VP of Autonomous Driving,NVIDIA GTC,2025,"Autonomous Vehicles: From Research to Production",S62755,Keynote,2025-03-20,https://www.nvidia.com/gtc/session-catalog/,1.0
