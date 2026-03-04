@@ -1,0 +1,88 @@
+{
+  "totalResults": 5,
+  "totalPages": 1,
+  "currentPage": 1,
+  "pageSize": 100,
+  "data": [
+    {
+      "sessionId": "S62315",
+      "title": "Accelerating AI Workloads with NVIDIA GPUs",
+      "sessionType": "Session",
+      "date": "2025-03-18",
+      "speakers": [
+        {
+          "fullName": "Sarah Chen",
+          "companyName": "NVIDIA Corporation",
+          "jobTitle": "Director of AI Research"
+        }
+      ]
+    },
+    {
+      "sessionId": "S62420",
+      "title": "Building Large Language Models at Scale",
+      "sessionType": "Workshop",
+      "date": "2025-03-18",
+      "speakers": [
+        {
+          "fullName": "James Rodriguez",
+          "companyName": "Google LLC",
+          "jobTitle": "Senior Staff Engineer"
+        },
+        {
+          "fullName": "Emily Watson",
+          "companyName": "Google LLC",
+          "jobTitle": "Research Scientist"
+        }
+      ]
+    },
+    {
+      "sessionId": "S62533",
+      "title": "Generative AI in Healthcare",
+      "sessionType": "Panel",
+      "date": "2025-03-19",
+      "speakers": [
+        {
+          "fullName": "Dr. Aisha Patel",
+          "companyName": "Mayo Clinic",
+          "jobTitle": "Chief Data Officer"
+        },
+        {
+          "fullName": "Michael Torres",
+          "companyName": "NVIDIA Corp.",
+          "jobTitle": "Healthcare AI Lead"
+        }
+      ]
+    },
+    {
+      "sessionId": "S62641",
+      "title": "Edge AI Deployment Strategies",
+      "sessionType": "Talk",
+      "date": "2025-03-19",
+      "speakers": [
+        {
+          "fullName": "Lisa Park",
+          "companyName": "Meta Platforms Inc",
+          "jobTitle": "Edge Computing Architect"
+        }
+      ]
+    },
+    {
+      "sessionId": "S62755",
+      "title": "Autonomous Vehicles: From Research to Production",
+      "sessionType": "Keynote",
+      "date": "2025-03-20",
+      "speakers": [
+        {
+          "fullName": "David Kim",
+          "companyName": "Tesla Inc.",
+          "jobTitle": "VP of Autonomous Driving"
+        },
+        {
+          "fullName": "Sarah Chen",
+          "companyName": "NVIDIA Corporation",
+          "jobTitle": "Director of AI Research"
+        }
+      ]
+    }
+  ]
+}
